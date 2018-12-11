@@ -1,0 +1,9 @@
+https://aws.amazon.com/getting-started/projects/setup-jenkins-build-server/
+
+# What you'll accomplish:
+
+**Launch a virtual application server to host your Jenkins installation** using Amazon EC2. In this single-node setup, both the Jenkins server and agent run on the same Amazon EC2 instance. The instance type you provision will match your expected load. You will also be able to resize the instance if your expected load changes.
+
+**Deploy Jenkins** on Amazon EC2. You will download and deploy the latest version of Jenkins.
+
+**Configure Jenkins with build servers**. You will configure Jenkins so that it spins up additional Amazon EC2 instances as build servers, based on resource consumption.
