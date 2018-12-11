@@ -10,4 +10,6 @@ https://aws.amazon.com/getting-started/projects/setup-jenkins-build-server/
 
 # Notes
 
-First attempt I used the Amazon Linux AMI 2018.03.0 (HVM), SSD Volume Type - ami-0cd3dfa4e37921605 but this failed because Jenkins wanted Java 1.8 but the AMI only provided Java 1.7. Restarted using Amazon Linux 2 AMI (HVM), SSD Volume Type - ami-02e680c4540db351e
+First attempt failed using Amazon Linux AMI 2018.03.0 (HVM), SSD Volume Type - ami-0cd3dfa4e37921605. This failed because Jenkins wanted Java 1.8 but the AMI only provided Java 1.7.
+
+Restarted using Amazon Linux 2 AMI (HVM), SSD Volume Type - ami-02e680c4540db351e. Jenkins service start failed because Java was not present at all but sudo yum install java seemed to work.
